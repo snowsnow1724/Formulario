@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitud de Empleo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <form action="#" method="post" id="job-form">
+            <h1>Solicitud de Empleo</h1>
+            <p class="subtitle">Complete el formulario para postularse a la vacante.</p>
+
+            <div class="section">
+                <label for="nombre-completo">Nombre Completo</label>
+                <input type="text" id="nombre-completo" name="nombre" placeholder="Ej. Ana García" required>
+
+                <label for="fecha-nacimiento">Fecha de Nacimiento</label>
+                <input type="date" id="fecha-nacimiento" name="fecha-nacimiento" required>
+            </div>
+
+            <div class="section">
+                <label for="telefono">Teléfono de contacto (10 dígitos)</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="5512345678" maxlength="10" required>
+
+                <label for="puesto-select">Puesto de Interés</label>
+                <select id="puesto-select" name="puesto" required>
+                    <option value="">Seleccione una opción...</option>
+                    <option value="frontend">Desarrollador Frontend</option>
+                    <option value="backend">Desarrollador Backend</option>
+                    <option value="diseno">Diseñador UI/UX</option>
+                </select>
+            </div>
+
+            <div class="section">
+                <label>Preferencia de Jornada:</label>
+                <div class="radio-group">
+                    <input type="radio" id="remoto" name="jornada" value="remoto">
+                    <label for="remoto" class="label-inline">Remoto</label>
+                    
+                    <input type="radio" id="presencial" name="jornada" value="presencial">
+                    <label for="presencial" class="label-inline">Presencial</label>
+                </div>
+
+                <label>Dominio de Lenguajes:</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="html" name="habilidad" value="html">
+                    <label for="html" class="label-inline">HTML/CSS</label>
+                    
+                    <input type="checkbox" id="js" name="habilidad" value="js">
+                    <label for="js" class="label-inline">JavaScript</label>
+                    
+                    <input type="checkbox" id="sql" name="habilidad" value="sql">
+                    <label for="sql" class="label-inline">SQL</label>
+
+                    <input type="checkbox" id="kotlin" name="habilidad" value="kotlin">
+                    <label for="kotlin" class="label-inline">Kotlin</label>
+
+                    <input type="checkbox" id="python" name="habilidad" value="python">
+                    <label for="python" class="label-inline">Python</label>
+                </div>
+            </div>
+
+            <div class="section">
+                <label for="perfil">Perfil Profesional / Resumen</label>
+                <textarea id="perfil" name="perfil" rows="5" placeholder="Describe brevemente tu experiencia y motivaciones..."></textarea>
+            </div>
+
+            <div class="button-container">
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+                <button type="reset" class="btn-reset">Limpiar</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        // Validación: Mayor de 15 años
+        const fechaInput = document.getElementById('fecha-nacimiento');
+        const hoy = new Date();
+        const fechaLimite = new Date(hoy.getFullYear() - 15, hoy.getMonth(), hoy.getDate());
+        fechaInput.max = fechaLimite.toISOString().split('T')[0];
+
+        // Validación: Solo números en teléfono
+        const telInput = document.getElementById('telefono');
+        telInput.addEventListener('input', function() {
+            this.value = this.value.replace(/\D/g, '');
+        });
+    </script>
+</body>
+</html>

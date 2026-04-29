@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #b6dbe7;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    color: #333333;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+}
+
+form {
+    background: #f8f7c865;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    border: 30px solid #3074a5;
+}
+
+h1 {
+    margin-top: 0;
+    color: #b48240;
+    font-size: 24px;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: #664425;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+
+.section {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    margin-top: 15px;
+    color: #237e85;
+    font-size: 14px;
+}
+
+
+input[type="text"],
+input[type="date"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #dce1e5;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 4px rgba(0,123,255,0.1);
+}
+
+textarea {
+    resize: none;
+}
+
+
+.label-inline {
+    display: inline-block;
+    font-weight: 500;
+    margin-right: 15px;
+    margin-top: 5px;
+    cursor: pointer;
+    background: #e3e7a3;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+    transition: 0.2s;
+}
+
+.label-inline:hover {
+    background: #e9ecef;
+}
+
+.radio-group, .checkbox-group {
+    margin-bottom: 15px;
+    padding: 5px 0;
+}
+
+
+.button-container {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn-submit {
+    background-color: #b48240;
+    color: white;
+}
+
+.btn-submit:hover {
+    opacity: 0.9;
+}
+
+.btn-reset {
+    background-color: transparent;
+    color: #333;
+    border: 1px solid #dce1e5;
+}
+
+.btn-reset:hover {
+    background-color: #72b5b9bd;
+    color: #333;
+}
+
+button:active {
+    transform: scale(0.98);
+}
